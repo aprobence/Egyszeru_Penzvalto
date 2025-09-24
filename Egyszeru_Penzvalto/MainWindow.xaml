@@ -1,0 +1,36 @@
+﻿<Window x:Class="Egyszeru_Penzvalto.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Egyszeru_Penzvalto"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+	<StackPanel Margin="10">
+		<TextBlock Text="Egyszerű pénzváltó" FontSize="20" FontWeight="Bold" Margin="0,0,0,20" HorizontalAlignment="Center"/>
+
+		<WrapPanel Margin="10" Width="766">
+			<TextBlock Text="Összeg (HUF):"/>
+			<TextBox x:Name="OsszegTextBox" Width="200" Margin="10,0,10,0"/>
+
+			<TextBlock Text="Cél valuta:"/>
+			<ComboBox x:Name="ValutaComboBox" Width="200" Margin="10,0,0,0">
+				<ComboBoxItem Content="EUR" />
+				<ComboBoxItem Content="USD" />
+				<ComboBoxItem Content="GBP" />
+			</ComboBox>
+
+			<Button Content="Váltás"  Width="100" Margin="70,0,0,0" Click="ValtasButton_Click"/>
+		</WrapPanel>
+
+		<TextBlock x:Name="EredmenyTextBlock" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Margin="10"/>
+
+		<Grid>
+			<Button Content="Törlés"  Width="100" HorizontalAlignment="Left" Click="TorlesButton_Click"/>
+			<CheckBox x:Name="AtvaltasForditva" Content="Átváltás fordítva" Margin="10,0,0,0" HorizontalAlignment="Right"/>
+		</Grid>
+			
+
+	</StackPanel>
+
+</Window>
